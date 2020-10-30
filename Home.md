@@ -11,7 +11,7 @@ Poster
 
 ## Ongoing Work Documentation
 ### Problem Summary
-Smartphone addiction, or more specifically social media smartphone addiction addiction, is an increasingly prevalent problem in modern society. 90% of people use a smartphone on a daily basis, but it’s the amount of time people are spending that is so worrying. ‘Mobile internet’ usage is continually increasing year after year, with the average user spending nearly 4 hours on ‘mobile internet’ in 2020. Along with this increase in screen time come a myriad of mental health issues including depression, loneliness and a constant compulsion to have access to their phone. BreakTime aims to address these addictions by promoting awareness for individual users and encourage them to spend their time elsewhere.
+Smartphone addiction, or more specifically social media smartphone addiction, is an increasingly prevalent problem in modern society. 90% of people use a smartphone on a daily basis, but it’s the amount of time people are spending that is so worrying. ‘Mobile internet’ usage is continually increasing year after year, with the average user spending nearly 4 hours on ‘mobile internet’ in 2020. Along with this increase in screen time come a myriad of mental health issues including depression, loneliness and a constant compulsion to have access to their phone. BreakTime aims to address these addictions by promoting awareness for individual users and encourage them to spend their time elsewhere.
 
 
 ### Design Process
@@ -55,8 +55,9 @@ The following list shows the **major changes** made for the **final prototype**:
 **Joshua Robertson:**
 * Low Fidelity Prototype Design
 * System Flow Design
-* Prototype Medium and High Fidelity Design and Coding
-* Poster and Brochure
+* Prototype Low, Medium and High Fidelity Design and Coding
+* Poster
+* Readme.md
 * Script
 
 **Joshua Williamson:**
