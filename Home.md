@@ -3,14 +3,12 @@ Welcome to the TeamAvatar wiki!
 
 Our prototype started out with an idea – Preventing Smartphone Addiction. From here our team started our research, prioritising primary research such as questionnaires and secondary research from cited journal articles. 
 
-![](file:///C:/Users/Home/Documents/uni/DECO3500/picture.PNG)
 
 From this initial research we adjusted our concept approach accordingly. User feedback from questionnaires made it clear that the majority of time spent on smartphones was browsing and engaging in social media. Instead of focusing on ‘smartphone addiction’ we would address social media addiction through the use of smartphones. Large social media applications such as Facebook and Instagram would be targeted and made the focus of our concept. Additionally, a key issue uncovered from the secondary research was the ‘invisible addiction’ caused by smartphones, whereby users were not aware of the amount of time they were spending on their phones. This meant a shift in focus to making the user aware of how much time they were spending on their phones as opposed to stopping their addiction. 
 From here Team Avatar developed the low fidelity prototype through Figma. [Figma Design Screens](https://www.figma.com/file/LEsSwUu1xm7MP4pGAdvVow/Low-Fidelity?node-id=0%3A1)
  
 
 This design was based off the research and concept shifts done buy the team and was designed in line with our design guide [Design Guide Document](https://docs.google.com/document/d/1w16gfYR458IGLpDs8jDOD_KF7BU803AU0Up6Z08MAGU/edit) (minus the colour). Think Aloud Protocols were then conducted to gain further feedback. 
-
 
 
 The nature of Figma meant that we would not conduct the Think Aloud Protocol in a way that was clear to participants. The screens only followed a numbered flow rather than the prototype actually being interactive to the user’s response like with a paper prototype or adobe xd prototype. This unfortunately meant that users could not accurately identify how our prototype flowed and failed to understand the design and purpose of the individual screens. Nevertheless, this stage of testing provided Team Avatar with necessary feedback, the primary concern being user feedback and awareness of where they were in the application. 
