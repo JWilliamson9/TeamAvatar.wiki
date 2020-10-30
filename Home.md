@@ -6,7 +6,7 @@ Poster:
 
 [Brochure](https://www.canva.com/design/DAEMCJLxoSk/oKvwcEVX8Gq7UM_NHefFbw/edit)
 
-Our prototype started out with an idea – Preventing Smartphone Addiction. From here our team started our research, prioritising primary research such as questionnaires and secondary research from cited journal articles. [Online Questionnaire](https://imgur.com/a/G1ODnxH)
+Our prototype started out with an idea – Preventing Smartphone Addiction. From here our team started our research, prioritising primary research such as questionnaires and secondary research from cited journal articles. [Online Questionnaire](https://docs.google.com/forms/d/e/1FAIpQLSeCEq-p-JJjVfswyo8F4HF6MDyu-DQXBsoGTnffLYS5m1tgjQ/viewanalytics)
 
 
 From this initial research we adjusted our concept approach accordingly. User feedback from questionnaires made it clear that the majority of time spent on smartphones was browsing and engaging in social media. Instead of focusing on ‘smartphone addiction’ we would address social media addiction through the use of smartphones. Large social media applications such as Facebook and Instagram would be targeted and made the focus of our concept. Additionally, a key issue uncovered from the secondary research was the ‘invisible addiction’ caused by smartphones, whereby users were not aware of the amount of time they were spending on their phones. This meant a shift in focus to making the user aware of how much time they were spending on their phones as opposed to stopping their addiction. 
