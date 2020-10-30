@@ -5,7 +5,7 @@ Welcome to the TeamAvatar wiki!
 
 See [readme.md](https://github.com/JWilliamson9/TeamAvatar/blob/master/README.md) for the link and instructions on how to deploy the prototype.
 
-Poster
+[Poster](https://drive.google.com/file/d/1zCVQQhAPNpO4R3YzAedxKPlxUSq6myUZ/view?usp=sharing)
 
 [Brochure](https://www.canva.com/design/DAEMCJLxoSk/oKvwcEVX8Gq7UM_NHefFbw/edit)
 
