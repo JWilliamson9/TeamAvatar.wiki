@@ -11,6 +11,8 @@ Poster
 
 ## Ongoing Work Documentation
 ### Problem Summary
+Smartphone addiction, or more specifically social media smartphone addiction addiction, is an increasingly prevalent problem in modern society. 90% of people use a smartphone on a daily basis, but it’s the amount of time people are spending that is so worrying. ‘Mobile internet’ usage is continually increasing year after year, with the average user spending nearly 4 hours on ‘mobile internet’ in 2020. Along with this increase in screen time come a myriad of mental health issues including depression, loneliness and a constant compulsion to have access to their phone. BreakTime aims to address these addictions by promoting awareness for individual users and encourage them to spend their time elsewhere.
+
 
 ### Design Process
 Our prototype started out with an idea – Preventing Smartphone Addiction. From here our team started our research, prioritising primary research such as questionnaires and secondary research from cited journal articles. [Online Questionnaire](https://docs.google.com/forms/d/e/1FAIpQLSeCEq-p-JJjVfswyo8F4HF6MDyu-DQXBsoGTnffLYS5m1tgjQ/viewanalytics)
@@ -27,7 +29,9 @@ Further design alterations were then discussed and chosen, focused on the colour
 
 Finally, for our high fidelity prototype the team began coding a front-end application that would plug-in to Facebook as an extension. JavaScript, CSS and HTML would be used for the source code and it would be complied in a GitHub repository so all members of Team Avatar could access the project. The design for the final prototype would be based off the figma screen designs and largely unchanged barring the design alterations mentioned above and visual features. Contrary to the original design guide proposed, the team opted for a simpler style using only grey and blue, without the orange. This was primarily done following questions in the think aloud protocol asking users about colour preferences. 
 
-Once the core features of the application were implemented, Team Avatar undertook a final round of user testing. Participants were asked to experiment with the plug-in and then asked a couple quick questions regarding the application. This round of user testing was focused on understanding whether uses would actually interact with the plug-in and how the application would make them feel. Although design of the application was still a concern for Team Avatar, ensuring effectiveness of the app and user experience were our primary concerns. 
+Once the core features of the application were implemented, Team Avatar undertook a final round of user testing. Participants were asked to experiment with the plug-in and then asked a couple quick questions regarding the application. This round of user testing was focused on understanding whether uses would actually interact with the plug-in and how the application would make them feel. Although design of the application was still a concern for Team Avatar, ensuring effectiveness of the app and user experience were our primary concerns. [Final Round of User Testing](https://docs.google.com/document/d/1sQ5qglVzYquKpd9iDE3YsTgUKYxmKBbSWTbpbBboQYs/edit)
+
+This round of feedback guided Team Avatar to make a final set of changes for the high-fidelity prototype, as listed below.
 
 The following list shows the **major changes** made for the **final prototype**:
 1. Changed to include solo and social activities - due to user feedback and tutor feedback of not having options that could be done instantly, as most couldn't be bothered planning out too much, but also still kept this to suit all users as some of the feedback indicated that it was still good to have and a nice option if you wanted to do more.
