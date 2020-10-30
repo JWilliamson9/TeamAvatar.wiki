@@ -24,8 +24,8 @@ Finally, for our high fidelity prototype the team began coding a front-end appli
 
 Once the core features of the application were implemented, Team Avatar undertook a final round of user testing. Participants were asked to experiment with the plug-in and then asked a couple quick questions regarding the application. This round of user testing was focused on understanding whether uses would actually interact with the plug-in and how the application would make them feel. Although design of the application was still a concern for Team Avatar, ensuring effectiveness of the app and user experience were our primary concerns. 
 
-The following list shows the major changes made for the final prototype:
-1. Changed to include solo and social activities - due to user feed back and tutor feed back
+The following list shows the **major changes** made for the **final prototype**:
+1. Changed to include solo and social activities - due to user feedback and tutor feed back
 
 2. Changed the awareness text based from user feedback and tutor as well, to say what we could have done in that time
 
@@ -34,5 +34,6 @@ The following list shows the major changes made for the final prototype:
 4. Fixed some styling issues
 
 5. Added a friend search in the invite screen due to user feedback
+
 6. Added a random interval whilst the user scrolls for our popup to randomly display each time - again changed based on feedback
 
