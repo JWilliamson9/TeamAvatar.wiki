@@ -6,10 +6,10 @@ Our prototype started out with an idea – Preventing Smartphone Addiction. From
 
 
 From this initial research we adjusted our concept approach accordingly. User feedback from questionnaires made it clear that the majority of time spent on smartphones was browsing and engaging in social media. Instead of focusing on ‘smartphone addiction’ we would address social media addiction through the use of smartphones. Large social media applications such as Facebook and Instagram would be targeted and made the focus of our concept. Additionally, a key issue uncovered from the secondary research was the ‘invisible addiction’ caused by smartphones, whereby users were not aware of the amount of time they were spending on their phones. This meant a shift in focus to making the user aware of how much time they were spending on their phones as opposed to stopping their addiction. 
-From here Team Avatar developed the low fidelity prototype through Figma. 
+From here Team Avatar developed the low fidelity prototype through Figma. [Figma Design Screens](https://www.figma.com/file/LEsSwUu1xm7MP4pGAdvVow/Low-Fidelity?node-id=0%3A1)
  
 
-This design was based off the research and concept shifts done buy the team and was designed in line with our design guide (minus the colour). Think Aloud Protocols were then conducted to gain further feedback. 
+This design was based off the research and concept shifts done buy the team and was designed in line with our design guide [Design Guide Document](https://docs.google.com/document/d/1w16gfYR458IGLpDs8jDOD_KF7BU803AU0Up6Z08MAGU/edit) (minus the colour). Think Aloud Protocols were then conducted to gain further feedback. 
 
 
 
