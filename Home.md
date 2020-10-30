@@ -1,0 +1,23 @@
+Welcome to the TeamAvatar wiki!
+
+
+Our prototype started out with an idea – Preventing Smartphone Addiction. From here our team started our research, prioritising primary research such as questionnaires and secondary research from cited journal articles. 
+
+
+
+From this initial research we adjusted our concept approach accordingly. User feedback from questionnaires made it clear that the majority of time spent on smartphones was browsing and engaging in social media. Instead of focusing on ‘smartphone addiction’ we would address social media addiction through the use of smartphones. Large social media applications such as Facebook and Instagram would be targeted and made the focus of our concept. Additionally, a key issue uncovered from the secondary research was the ‘invisible addiction’ caused by smartphones, whereby users were not aware of the amount of time they were spending on their phones. This meant a shift in focus to making the user aware of how much time they were spending on their phones as opposed to stopping their addiction. 
+From here Team Avatar developed the low fidelity prototype through Figma. 
+ 
+
+This design was based off the research and concept shifts done buy the team and was designed in line with our design guide (minus the colour). Think Aloud Protocols were then conducted to gain further feedback. 
+
+
+
+The nature of Figma meant that we would not conduct the Think Aloud Protocol in a way that was clear to participants. The screens only followed a numbered flow rather than the prototype actually being interactive to the user’s response like with a paper prototype or adobe xd prototype. This unfortunately meant that users could not accurately identify how our prototype flowed and failed to understand the design and purpose of the individual screens. Nevertheless, this stage of testing provided Team Avatar with necessary feedback, the primary concern being user feedback and awareness of where they were in the application. 
+
+Further design alterations were then discussed and chosen, focused on the colour choices and visual features of the plug-in. The current prototype and design was also discussed with tutors, who recommended a larger focus on the ‘user awareness’ aspect of the application, as well as implementing a feature which would only trigger the plug-in based on what the user was actually engaging with on their phone. 
+
+Finally, for our high fidelity prototype the team began coding a front-end application that would plug-in to Facebook as an extension. JavaScript, CSS and HTML would be used for the source code and it would be complied in a GitHub repository so all members of Team Avatar could access the project. The design for the final prototype would be based off the figma screen designs and largely unchanged barring the design alterations mentioned above and visual features. Contrary to the original design guide proposed, the team opted for a simpler style using only grey and blue, without the orange. This was primarily done following questions in the think aloud protocol asking users about colour preferences. 
+
+Once the core features of the application were implemented, Team Avatar undertook a final round of user testing. Participants were asked to experiment with the plug-in and then asked a couple quick questions regarding the application. This round of user testing was focused on understanding whether uses would actually interact with the plug-in and how the application would make them feel. Although design of the application was still a concern for Team Avatar, ensuring effectiveness of the app and user experience were our primary concerns. 
+
