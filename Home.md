@@ -25,15 +25,15 @@ Finally, for our high fidelity prototype the team began coding a front-end appli
 Once the core features of the application were implemented, Team Avatar undertook a final round of user testing. Participants were asked to experiment with the plug-in and then asked a couple quick questions regarding the application. This round of user testing was focused on understanding whether uses would actually interact with the plug-in and how the application would make them feel. Although design of the application was still a concern for Team Avatar, ensuring effectiveness of the app and user experience were our primary concerns. 
 
 The following list shows the **major changes** made for the **final prototype**:
-1. Changed to include solo and social activities - due to user feedback and tutor feed back
+1. Changed to include solo and social activities - due to user feedback and tutor feedback of not having options that could be done instantly, as most couldn't be bothered planning out too much, but also still kept this to suit all users as some of the feedback indicated that it was still good to have and a nice option if you wanted to do more.
 
-2. Changed the awareness text based from user feedback and tutor as well, to say what we could have done in that time
+2. Changed the awareness text based from user feedback and tutor as well, to say what we could have done in that time, which resonated as more effective through our user testing than what we had, and seemed to be the most popular and eye-opening option.
 
 3. Changed the social activities to include items that can be done immediately or later (later still works because it achieves the goal of getting a user to not be on their phone at some point and activities can't always be done straight away)
 
-4. Fixed some styling issues
+4. Fixed some styling issues and made it more vibrant and easier to follow based on feedback
 
-5. Added a friend search in the invite screen due to user feedback
+5. Added a friend search in the invite screen due to user feedback whereby user's wouldn't want to scroll through whole friend list and rather just find particular friends.
 
-6. Added a random interval whilst the user scrolls for our popup to randomly display each time - again changed based on feedback
+6. Added a random interval whilst the user scrolls for our popup to randomly display each time - again changed based on feedback which detailed how a set time would just be ignored and many users may be ready for it if they figured out when the pop-up may display. Please note - for demonstration purposes, the random interval has been set to 20-40 seconds, when we would have it longer, but would not be feasible or sensible in demonstration.
 
