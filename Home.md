@@ -37,3 +37,33 @@ The following list shows the **major changes** made for the **final prototype**:
 
 6. Added a random interval whilst the user scrolls for our popup to randomly display each time - again changed based on feedback which detailed how a set time would just be ignored and many users may be ready for it if they figured out when the pop-up may display. Please note - for demonstration purposes, the random interval has been set to 20-40 seconds, when we would have it longer, but would not be feasible or sensible in demonstration.
 
+## Task Allocation
+
+**Joshua Robertson:**
+* Low Fidelity Prototype Design
+* System Flow Design
+* Prototype Medium and High Fidelity Design and Coding
+* Poster and Brochure
+* Script
+
+**Joshua Williamson:**
+* Style Guide
+* Evaluation Design
+* Prototype Medium and High Fidelity Design and Coding
+* Wiki
+* Zone Creation and Upload for prototype hosting
+* Readme.md
+* Script
+
+**Andrew Shaw:**
+* Feature list and description
+* Evaluation Design
+* All Fidelity User Testing
+* Wiki
+* Poster and Brochure
+
+**Chloe Tan:**
+* Feature list and description
+* Low Fidelity Prototype Design
+* All Fidelity User Testing
+* Poster and Brochure
