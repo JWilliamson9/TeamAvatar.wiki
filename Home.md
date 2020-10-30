@@ -1,5 +1,10 @@
 Welcome to the TeamAvatar wiki!
 
+See readme.md for the link and instructions on how to deploy the prototype.
+
+Poster:
+
+Brochure:
 
 Our prototype started out with an idea – Preventing Smartphone Addiction. From here our team started our research, prioritising primary research such as questionnaires and secondary research from cited journal articles. ![Online Questionnaire](https://imgur.com/a/G1ODnxH)
 
