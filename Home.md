@@ -3,7 +3,7 @@ Welcome to the TeamAvatar wiki!
 
 Our prototype started out with an idea – Preventing Smartphone Addiction. From here our team started our research, prioritising primary research such as questionnaires and secondary research from cited journal articles. 
 
-
+![](file:///C:/Users/Home/Documents/uni/DECO3500/picture.PNG)
 
 From this initial research we adjusted our concept approach accordingly. User feedback from questionnaires made it clear that the majority of time spent on smartphones was browsing and engaging in social media. Instead of focusing on ‘smartphone addiction’ we would address social media addiction through the use of smartphones. Large social media applications such as Facebook and Instagram would be targeted and made the focus of our concept. Additionally, a key issue uncovered from the secondary research was the ‘invisible addiction’ caused by smartphones, whereby users were not aware of the amount of time they were spending on their phones. This meant a shift in focus to making the user aware of how much time they were spending on their phones as opposed to stopping their addiction. 
 From here Team Avatar developed the low fidelity prototype through Figma. [Figma Design Screens](https://www.figma.com/file/LEsSwUu1xm7MP4pGAdvVow/Low-Fidelity?node-id=0%3A1)
